@@ -56,6 +56,20 @@ h1 em{color:#d6bd82;font-style:italic}
  .bottom{left:24px;right:24px;bottom:20px}
  .logo{width:125px}
 }
+.scene02{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#100e09;display:flex;align-items:center;padding:clamp(70px,10vh,120px) clamp(24px,9vw,140px)}
+.scene02-art{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,7,5,.96) 0%,rgba(8,7,5,.82) 43%,rgba(8,7,5,.18) 100%),url('./scene01-hero.webp') center 44%/cover;filter:saturate(.72)}
+.scene02:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#090805 0%,transparent 24%,transparent 75%,#090805 100%);pointer-events:none}
+.scene02-content{max-width:760px;position:relative}
+.scene02-index{font:9px Arial,sans-serif;letter-spacing:.3em;color:#c8ad70;margin:55px 0 22px}
+.scene02 h2{font-size:clamp(48px,8vw,112px);line-height:.88;letter-spacing:-.065em;font-weight:400;margin:0 0 32px}
+.scene02 h2 em{font-style:italic;color:#c8ad70}
+.scene02-copy{font:italic clamp(16px,1.8vw,21px)/1.55 Georgia,serif;color:#d9d0bf;max-width:480px}
+.scene02-rule{width:90px;height:1px;background:#b99d62;margin:38px 0 22px}
+.scene02-foot{font:9px/1.8 Arial,sans-serif;letter-spacing:.25em;color:#c8ad70}
+.scene02-back{margin-top:34px}
+.scene02-side{position:absolute;right:clamp(22px,4vw,60px);bottom:32px;writing-mode:vertical-rl;font:8px Arial,sans-serif;letter-spacing:.3em;color:#b7a98d}
+.scene02-side span{padding:12px 0;color:#c8ad70}
+@media(max-width:700px){.scene02{min-height:100svh;padding:90px 25px 100px;align-items:center}.scene02-art{background-position:61% center;background-image:linear-gradient(90deg,rgba(8,7,5,.93),rgba(8,7,5,.64) 70%,rgba(8,7,5,.35)),url('./scene01-hero.webp')}.scene02-index{margin-top:45px}.scene02 h2{font-size:clamp(46px,12vw,70px)}.scene02-copy{max-width:320px}.scene02-side{right:13px;bottom:20px;font-size:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -72,12 +86,26 @@ h1 em{color:#d6bd82;font-style:italic}
  <div class="bottom"><span>TAP TO BREAK THE SURFACE&nbsp; ↓</span><small>SAPTA WIJI<br>COFFEE ROASTERY</small></div>
  <div class="reveal"><div class="reveal-inner"><div class="eyebrow">THE SUPPLY ROOM / 01</div><h2>THERE IS MORE<br>INSIDE.</h2><p>One bean. Countless decisions.<br>Let's go beneath the surface.</p><button class="next" id="continue">ENTER THE ROOM ↗</button></div></div>
 </section>
+<section class="scene02" id="scene02">
+ <div class="scene02-art" aria-hidden="true"></div>
+ <div class="scene02-content">
+  <div class="eyebrow">THE SUPPLY ROOM / 02</div>
+  <p class="scene02-index">01 — THE BEGINNING</p>
+  <h2>EVERYTHING<br>BEGINS <em>SOMEWHERE.</em></h2>
+  <p class="scene02-copy">Before a coffee becomes a profile, a roast, or a cup — it begins with a place. The land, the climate, the people, and the choices behind every harvest shape what comes next.</p>
+  <div class="scene02-rule"></div>
+  <p class="scene02-foot">ORIGIN IS THE FIRST CHAPTER.<br>NOT THE WHOLE STORY.</p>
+  <button class="next scene02-back" id="backToEntry">← BACK TO THE SURFACE</button>
+ </div>
+ <div class="scene02-side">BEYOND THE BEANS <span>—</span> SAPTA WIJI</div>
+</section>
 <script>
 const hero=document.getElementById('hero'),touch=document.getElementById('touch');
 let opened=false;
 function openExperience(){if(opened)return;opened=true;hero.classList.add('activated');touch.disabled=true;touch.querySelector('span:first-child').textContent='Revealing...'}
 touch.addEventListener('click',openExperience);
-document.getElementById('continue').addEventListener('click',()=>{alert('Scene 02 is our next build. This button is a transition placeholder for now.')});
+document.getElementById('continue').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
+document.getElementById('backToEntry').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
 if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(opened)return;const x=(e.clientX/innerWidth-.5)*8,y=(e.clientY/innerHeight-.5)*8;document.querySelector('.art').style.transform=`scale(1.04) translate(${x}px,${y}px)`})}
 </script>
 </body></html>
