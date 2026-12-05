@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090805">
+<title>THE SUPPLY ROOM — Sapta Wiji</title>
+<style>
+:root{--ivory:#f1eadb;--gold:#c8ad70;--black:#080806}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--ivory);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.hero{height:100svh;min-height:620px;position:relative;isolation:isolate;overflow:hidden;background:#080806}
+.art{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 48%,rgba(0,0,0,.03) 100%),url('assets/scene01-hero.webp');background-size:cover;background-position:center 48%;transform:scale(1.04);transition:transform 1.8s cubic-bezier(.2,.7,.2,1),filter 1.4s}
+.shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 28%,transparent 75%,rgba(0,0,0,.25));pointer-events:none}
+header{position:absolute;z-index:5;top:0;left:0;right:0;padding:clamp(18px,3vw,38px) clamp(20px,5vw,70px);display:flex;justify-content:space-between;align-items:flex-start}
+.logo{width:clamp(112px,15vw,185px);height:auto;filter:drop-shadow(0 2px 8px #0008)}
+.menu{font:10px Arial,sans-serif;letter-spacing:.25em;color:#e9dfc8;border:0;background:none;padding:12px}
+.copy{position:absolute;z-index:4;left:clamp(24px,5.2vw,82px);top:50%;transform:translateY(-43%);max-width:min(48vw,660px);text-shadow:0 2px 22px #0008}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#d9c58f;display:flex;align-items:center;gap:18px}
+.eyebrow:after{content:"";height:1px;width:70px;background:#b89d64}
+h1{font-weight:400;font-size:clamp(44px,6.4vw,96px);line-height:.91;letter-spacing:-.055em;margin:34px 0 24px;text-transform:uppercase}
+h1 em{color:#d6bd82;font-style:italic}
+.sub{font-size:clamp(15px,1.55vw,21px);font-style:italic;line-height:1.35;color:#e8dfcf;max-width:350px}
+.touch{display:inline-flex;align-items:center;gap:18px;margin-top:clamp(55px,9vh,100px);padding:0;border:0;background:none;color:#eee5d3;font:10px Arial,sans-serif;letter-spacing:.27em;text-transform:uppercase;cursor:pointer}
+.target{width:54px;height:54px;border:1px solid #e4d8bd;border-radius:50%;display:grid;place-items:center;transition:.3s}
+.target:before{content:"";width:8px;height:8px;border-radius:50%;background:#e4d8bd;box-shadow:0 0 16px #e4d8bd}
+.touch:hover .target{transform:scale(1.16);background:#d6bd8222}
+.bottom{position:absolute;z-index:4;bottom:25px;left:clamp(24px,5.2vw,82px);right:clamp(24px,5.2vw,82px);display:flex;justify-content:space-between;align-items:end;font:9px Arial,sans-serif;letter-spacing:.26em;color:#d2c6aa}
+.bottom small{font-size:8px;letter-spacing:.22em;text-align:right;line-height:1.6}
+.grain{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+.flash{position:absolute;z-index:8;inset:0;background:#f2d9a4;opacity:0;pointer-events:none}
+.hero.activated .art{transform:scale(1.28);filter:brightness(1.4) contrast(1.15)}
+.hero.activated .flash{animation:flash .9s ease-out}
+.hero.activated .copy{animation:copyOut .9s ease forwards}
+.hero.activated .bottom{opacity:0;transition:.3s}
+@keyframes flash{0%{opacity:0}22%{opacity:.7}100%{opacity:0}}
+@keyframes copyOut{to{opacity:0;transform:translateY(-48%) scale(1.04)}}
+.reveal{position:absolute;z-index:9;inset:0;display:grid;place-items:center;text-align:center;padding:25px;background:radial-gradient(ellipse,#20190f 0,#080806 65%);opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}
+.hero.activated .reveal{opacity:1;visibility:visible;transition-delay:.65s}
+.reveal-inner{max-width:720px;transform:translateY(20px);transition:transform .8s .75s}
+.hero.activated .reveal-inner{transform:translateY(0)}
+.reveal .eyebrow{justify-content:center}.reveal .eyebrow:after{display:none}
+.reveal h2{font-weight:400;font-size:clamp(42px,8vw,104px);line-height:.92;letter-spacing:-.06em;margin:28px 0}
+.reveal p{font:italic 17px/1.5 Georgia,serif;color:#cfc2a8}
+.next{margin-top:35px;border:1px solid #c7ae79;background:transparent;color:#e9d8b4;padding:16px 22px;font:9px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;cursor:pointer}
+@media(max-width:700px){
+ .hero{min-height:700px}.art{background-position:58% center;background-image:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.05) 38%,rgba(0,0,0,.35)),url('assets/scene01-hero.webp')}
+ .copy{left:24px;right:24px;top:43%;transform:translateY(-35%);max-width:82vw}
+ h1{font-size:clamp(43px,11vw,68px);margin:25px 0 17px}
+ .sub{font-size:16px;max-width:250px}
+ .touch{margin-top:52px}.target{width:48px;height:48px}
+ .bottom{left:24px;right:24px;bottom:20px}
+ .logo{width:125px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="hero">
+ <div class="art" aria-hidden="true"></div><div class="shade"></div><div class="grain"></div><div class="flash"></div>
+ <header><img class="logo" src="assets/sapta-wiji-logo.png" alt="Sapta Wiji Roastery"><button class="menu" aria-label="Menu">☰</button></header>
+ <div class="copy">
+  <div class="eyebrow">THE SUPPLY ROOM</div>
+  <h1>THIS IS NOT<br>WHAT YOU<br>THINK <em>IT IS.</em></h1>
+  <div class="sub">Every coffee has a world<br>beneath its surface.</div>
+  <button class="touch" id="touch"><span>Touch the unknown</span><span class="target"></span></button>
+ </div>
+ <div class="bottom"><span>SCROLL TO EXPLORE&nbsp; ↓</span><small>SAPTA WIJI<br>COFFEE ROASTERY</small></div>
+ <div class="reveal"><div class="reveal-inner"><div class="eyebrow">THE SUPPLY ROOM / 01</div><h2>THERE IS MORE<br>INSIDE.</h2><p>One bean. Countless decisions.<br>Let's go beneath the surface.</p><button class="next" id="continue">ENTER THE ROOM ↗</button></div></div>
+</section>
+<script>
+const hero=document.getElementById('hero'),touch=document.getElementById('touch');
+let opened=false;
+function openExperience(){if(opened)return;opened=true;hero.classList.add('activated');touch.disabled=true;touch.querySelector('span:first-child').textContent='Revealing...'}
+touch.addEventListener('click',openExperience);
+document.getElementById('continue').addEventListener('click',()=>{alert('Scene 02 is our next build. This button is a transition placeholder for now.')});
+if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(opened)return;const x=(e.clientX/innerWidth-.5)*8,y=(e.clientY/innerHeight-.5)*8;document.querySelector('.art').style.transform=`scale(1.04) translate(${x}px,${y}px)`})}
+</script>
+</body></html>
