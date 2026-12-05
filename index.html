@@ -9,7 +9,7 @@
 :root{--ivory:#f1eadb;--gold:#c8ad70;--black:#080806}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--ivory);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
 .hero{height:100svh;min-height:620px;position:relative;isolation:isolate;overflow:hidden;background:#080806}
-.art{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 48%,rgba(0,0,0,.03) 100%),url('assets/scene01-hero.webp');background-size:cover;background-position:center 48%;transform:scale(1.04);transition:transform 1.8s cubic-bezier(.2,.7,.2,1),filter 1.4s}
+.art{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 48%,rgba(0,0,0,.03) 100%),url('scene01-hero.webp');background-size:cover;background-position:center 48%;transform:scale(1.04);transition:transform 1.8s cubic-bezier(.2,.7,.2,1),filter 1.4s}
 .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 28%,transparent 75%,rgba(0,0,0,.25));pointer-events:none}
 header{position:absolute;z-index:5;top:0;left:0;right:0;padding:clamp(18px,3vw,38px) clamp(20px,5vw,70px);display:flex;justify-content:space-between;align-items:flex-start}
 .logo{width:clamp(112px,15vw,185px);height:auto;filter:drop-shadow(0 2px 8px #0008)}
@@ -43,7 +43,7 @@ h1 em{color:#d6bd82;font-style:italic}
 .reveal p{font:italic 17px/1.5 Georgia,serif;color:#cfc2a8}
 .next{margin-top:35px;border:1px solid #c7ae79;background:transparent;color:#e9d8b4;padding:16px 22px;font:9px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;cursor:pointer}
 @media(max-width:700px){
- .hero{min-height:700px}.art{background-position:58% center;background-image:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.05) 38%,rgba(0,0,0,.35)),url('assets/scene01-hero.webp')}
+ .hero{min-height:700px}.art{background-position:58% center;background-image:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.05) 38%,rgba(0,0,0,.35)),url('scene01-hero.webp')}
  .copy{left:24px;right:24px;top:43%;transform:translateY(-35%);max-width:82vw}
  h1{font-size:clamp(43px,11vw,68px);margin:25px 0 17px}
  .sub{font-size:16px;max-width:250px}
@@ -57,7 +57,7 @@ h1 em{color:#d6bd82;font-style:italic}
 <body>
 <section class="hero" id="hero">
  <div class="art" aria-hidden="true"></div><div class="shade"></div><div class="grain"></div><div class="flash"></div>
- <header><img class="logo" src="assets/sapta-wiji-logo.png" alt="Sapta Wiji Roastery"><button class="menu" aria-label="Menu">☰</button></header>
+ <header><img class="logo" src="sapta-wiji-logo.png" alt="Sapta Wiji Roastery"><button class="menu" aria-label="Menu">☰</button></header>
  <div class="copy">
   <div class="eyebrow">THE SUPPLY ROOM</div>
   <h1>THIS IS NOT<br>WHAT YOU<br>THINK <em>IT IS.</em></h1>
