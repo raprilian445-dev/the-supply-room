@@ -70,6 +70,24 @@ h1 em{color:#d6bd82;font-style:italic}
 .scene02-side{position:absolute;right:clamp(22px,4vw,60px);bottom:32px;writing-mode:vertical-rl;font:8px Arial,sans-serif;letter-spacing:.3em;color:#b7a98d}
 .scene02-side span{padding:12px 0;color:#c8ad70}
 @media(max-width:700px){.scene02{min-height:100svh;padding:90px 25px 100px;align-items:center}.scene02-art{background-position:61% center;background-image:linear-gradient(90deg,rgba(8,7,5,.93),rgba(8,7,5,.64) 70%,rgba(8,7,5,.35)),url('./scene01-hero.webp')}.scene02-index{margin-top:45px}.scene02 h2{font-size:clamp(46px,12vw,70px)}.scene02-copy{max-width:320px}.scene02-side{right:13px;bottom:20px;font-size:7px}}
+.scene03{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#090805;color:var(--ivory);padding:clamp(80px,11vh,130px) clamp(24px,8vw,120px)}
+.scene03-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,7,5,.97) 0%,rgba(8,7,5,.86) 48%,rgba(8,7,5,.25) 100%),url('./scene01-hero.webp') 72% center/cover;filter:sepia(.25) saturate(.78)}
+.scene03:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#090805,transparent 22%,transparent 78%,#090805);pointer-events:none}
+.scene03-layout{max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.65fr);gap:clamp(35px,8vw,110px);align-items:center;min-height:calc(100svh - 180px)}
+.scene03 .eyebrow{color:#c8ad70}
+.scene03-number{font:9px Arial,sans-serif;letter-spacing:.32em;color:#bda16b;margin:54px 0 22px}
+.scene03 h2{font-size:clamp(58px,9vw,122px);font-weight:400;line-height:.82;letter-spacing:-.07em;margin:0 0 28px}
+.scene03 h2 em{color:#c8ad70;font-style:italic}
+.scene03-lead{font:italic clamp(18px,2vw,25px)/1.4 Georgia,serif;color:#e1d5bf;max-width:480px}
+.scene03-desc{font:13px/1.8 Arial,sans-serif;letter-spacing:.025em;color:#bfb5a2;max-width:430px;margin-top:25px}
+.roast-notes{border-left:1px solid #9d8352;padding-left:25px;display:grid;gap:27px}
+.roast-note span{font:8px Arial,sans-serif;letter-spacing:.28em;color:#c8ad70}
+.roast-note h3{font:400 23px Georgia,serif;margin:8px 0;color:#f0e8d8}
+.roast-note p{font:12px/1.65 Arial,sans-serif;color:#bfb5a2;margin:0;max-width:260px}
+.scene03-bottom{max-width:1100px;margin:45px auto 0;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff28;padding-top:20px}
+.scene03-bottom p{font:9px/1.7 Arial,sans-serif;letter-spacing:.24em;color:#b9a77e}
+.scene03-bottom button{border:1px solid #b99d62;background:transparent;color:#e9d8b4;padding:14px 18px;font:9px Arial,sans-serif;letter-spacing:.2em;cursor:pointer}
+@media(max-width:700px){.scene03{padding:90px 25px 45px}.scene03-bg{background-position:65% center;background-image:linear-gradient(90deg,rgba(8,7,5,.95),rgba(8,7,5,.75)),url('./scene01-hero.webp')}.scene03-layout{grid-template-columns:1fr;gap:44px;min-height:unset}.scene03-number{margin-top:48px}.scene03 h2{font-size:clamp(58px,16vw,90px)}.scene03-desc{font-size:12px}.roast-notes{grid-template-columns:1fr;gap:22px;margin:5px 0 0 5px}.scene03-bottom{margin-top:48px;gap:18px;align-items:flex-start;flex-direction:column}.scene03-bottom p{margin:0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -99,6 +117,24 @@ h1 em{color:#d6bd82;font-style:italic}
  </div>
  <div class="scene02-side">BEYOND THE BEANS <span>—</span> SAPTA WIJI</div>
 </section>
+<section class="scene03" id="scene03">
+ <div class="scene03-bg" aria-hidden="true"></div>
+ <div class="scene03-layout">
+  <div>
+   <div class="eyebrow">THE SUPPLY ROOM / 03</div>
+   <p class="scene03-number">02 — THE TRANSFORMATION</p>
+   <h2>THE<br><em>ROAST.</em></h2>
+   <p class="scene03-lead">A delicate transformation.<br>A more defined character.</p>
+   <p class="scene03-desc">Roasting is where potential begins to take shape. Heat, time, and airflow influence how a coffee develops — revealing its aroma, structure, and expression. Every choice changes what ends up in the cup.</p>
+  </div>
+  <div class="roast-notes">
+   <div class="roast-note"><span>01 / HEAT</span><h3>Apply with intention.</h3><p>Energy changes the pace and direction of development inside the bean.</p></div>
+   <div class="roast-note"><span>02 / TIME</span><h3>Know when to stop.</h3><p>Development is not simply about going darker. It is about shaping the desired character.</p></div>
+   <div class="roast-note"><span>03 / EVALUATION</span><h3>Taste what changed.</h3><p>The cup is where a roast profile is assessed, understood, and refined.</p></div>
+  </div>
+ </div>
+ <div class="scene03-bottom"><p>ROASTING IS NOT JUST A PROCESS.<br>IT IS A SERIES OF DECISIONS.</p><button id="backToOrigin">← RETURN TO ORIGIN</button></div>
+</section>
 <script>
 const hero=document.getElementById('hero'),touch=document.getElementById('touch');
 let opened=false;
@@ -106,6 +142,7 @@ function openExperience(){if(opened)return;opened=true;hero.classList.add('activ
 touch.addEventListener('click',openExperience);
 document.getElementById('continue').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
 document.getElementById('backToEntry').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('backToOrigin').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
 if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(opened)return;const x=(e.clientX/innerWidth-.5)*8,y=(e.clientY/innerHeight-.5)*8;document.querySelector('.art').style.transform=`scale(1.04) translate(${x}px,${y}px)`})}
 </script>
 </body></html>
