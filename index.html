@@ -88,6 +88,26 @@ h1 em{color:#d6bd82;font-style:italic}
 .scene03-bottom p{font:9px/1.7 Arial,sans-serif;letter-spacing:.24em;color:#b9a77e}
 .scene03-bottom button{border:1px solid #b99d62;background:transparent;color:#e9d8b4;padding:14px 18px;font:9px Arial,sans-serif;letter-spacing:.2em;cursor:pointer}
 @media(max-width:700px){.scene03{padding:90px 25px 45px}.scene03-bg{background-position:65% center;background-image:linear-gradient(90deg,rgba(8,7,5,.95),rgba(8,7,5,.75)),url('./scene01-hero.webp')}.scene03-layout{grid-template-columns:1fr;gap:44px;min-height:unset}.scene03-number{margin-top:48px}.scene03 h2{font-size:clamp(58px,16vw,90px)}.scene03-desc{font-size:12px}.roast-notes{grid-template-columns:1fr;gap:22px;margin:5px 0 0 5px}.scene03-bottom{margin-top:48px;gap:18px;align-items:flex-start;flex-direction:column}.scene03-bottom p{margin:0}}
+.scene04{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#0b0906;padding:clamp(85px,11vh,130px) clamp(24px,8vw,120px);display:flex;align-items:center}
+.scene04-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(8,7,5,.97),rgba(8,7,5,.82) 52%,rgba(8,7,5,.5)),url('./scene01-hero.webp') 58% center/cover;filter:grayscale(.45) sepia(.28)}
+.scene04:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#090805,transparent 25%,transparent 75%,#090805)}
+.scene04-layout{width:100%;max-width:1120px;margin:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.8fr);gap:clamp(40px,8vw,110px);align-items:center}
+.scene04 .eyebrow{color:#c8ad70}
+.scene04-index{font:9px Arial,sans-serif;letter-spacing:.3em;color:#bda16b;margin:52px 0 22px}
+.scene04 h2{font-size:clamp(48px,7.5vw,100px);line-height:.88;letter-spacing:-.065em;font-weight:400;margin:0 0 30px}
+.scene04 h2 em{font-style:italic;color:#c8ad70}
+.scene04-lead{font:italic clamp(18px,2vw,24px)/1.45 Georgia,serif;color:#e5dbc9;max-width:500px}
+.scene04-copy{font:13px/1.85 Arial,sans-serif;color:#bfb5a2;max-width:480px;margin-top:24px}
+.scene04-portrait{aspect-ratio:4/5;max-height:570px;border:1px solid #c8ad7066;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#1c170f,#080705 68%);overflow:hidden}
+.scene04-portrait:before,.scene04-portrait:after{content:"";position:absolute;border:1px solid #c8ad7033;border-radius:50%;width:75%;aspect-ratio:1}
+.scene04-portrait:after{width:55%}
+.portrait-mark{position:relative;z-index:1;font:9px/2 Arial,sans-serif;letter-spacing:.26em;color:#c8ad70}
+.portrait-mark strong{display:block;font:italic 42px Georgia,serif;letter-spacing:-.04em;color:#e8dfcf;margin-bottom:12px}
+.portrait-caption{position:absolute;left:18px;right:18px;bottom:17px;display:flex;justify-content:space-between;font:8px Arial,sans-serif;letter-spacing:.2em;color:#c4b89f}
+.scene04-bottom{max-width:1120px;margin:55px auto 0;border-top:1px solid #ffffff28;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.scene04-bottom p{font:9px/1.7 Arial,sans-serif;letter-spacing:.23em;color:#b9a77e}
+.scene04-bottom button{border:1px solid #b99d62;background:transparent;color:#e9d8b4;padding:14px 18px;font:9px Arial,sans-serif;letter-spacing:.2em;cursor:pointer}
+@media(max-width:700px){.scene04{padding:90px 25px 45px;display:block}.scene04-layout{grid-template-columns:1fr;gap:38px}.scene04-index{margin-top:45px}.scene04 h2{font-size:clamp(48px,12vw,76px)}.scene04-portrait{aspect-ratio:5/4;max-height:390px}.scene04-bottom{margin-top:45px;align-items:flex-start;flex-direction:column}.scene04-bottom p{margin:0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -135,6 +155,23 @@ h1 em{color:#d6bd82;font-style:italic}
  </div>
  <div class="scene03-bottom"><p>ROASTING IS NOT JUST A PROCESS.<br>IT IS A SERIES OF DECISIONS.</p><button id="backToOrigin">← RETURN TO ORIGIN</button></div>
 </section>
+<section class="scene04" id="scene04">
+ <div class="scene04-bg" aria-hidden="true"></div>
+ <div class="scene04-layout">
+  <div>
+   <div class="eyebrow">THE SUPPLY ROOM / 04</div>
+   <p class="scene04-index">03 — THE HUMAN ELEMENT</p>
+   <h2>BEHIND<br>EVERY ROAST,<br><em>A MIND.</em></h2>
+   <p class="scene04-lead">A roast profile is more than a curve. It is a series of decisions made with intention.</p>
+   <p class="scene04-copy">Understanding the bean. Reading its response to heat. Evaluating the cup. The craft of roasting asks for more than machinery — it asks for observation, knowledge, and a human point of view.</p>
+  </div>
+  <div class="scene04-portrait" aria-label="Reserved space for an authentic Head Roaster portrait">
+   <div class="portrait-mark"><strong>THE<br>ROASTER</strong>THE PERSON<br>BEHIND THE PROFILE</div>
+   <div class="portrait-caption"><span>SAPTA WIJI</span><span>HEAD ROASTER / PORTRAIT</span></div>
+  </div>
+ </div>
+ <div class="scene04-bottom"><p>THE MACHINE PROVIDES THE TOOLS.<br>THE HUMAN MAKES THE DECISIONS.</p><button id="backToRoast">← RETURN TO THE ROAST</button></div>
+</section>
 <script>
 const hero=document.getElementById('hero'),touch=document.getElementById('touch');
 let opened=false;
@@ -143,6 +180,7 @@ touch.addEventListener('click',openExperience);
 document.getElementById('continue').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
 document.getElementById('backToEntry').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
 document.getElementById('backToOrigin').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
+document.getElementById('backToRoast').addEventListener('click',()=>{document.getElementById('scene03').scrollIntoView({behavior:'smooth'});});
 if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(opened)return;const x=(e.clientX/innerWidth-.5)*8,y=(e.clientY/innerHeight-.5)*8;document.querySelector('.art').style.transform=`scale(1.04) translate(${x}px,${y}px)`})}
 </script>
 </body></html>
