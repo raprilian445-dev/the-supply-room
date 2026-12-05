@@ -108,6 +108,42 @@ h1 em{color:#d6bd82;font-style:italic}
 .scene04-bottom p{font:9px/1.7 Arial,sans-serif;letter-spacing:.23em;color:#b9a77e}
 .scene04-bottom button{border:1px solid #b99d62;background:transparent;color:#e9d8b4;padding:14px 18px;font:9px Arial,sans-serif;letter-spacing:.2em;cursor:pointer}
 @media(max-width:700px){.scene04{padding:90px 25px 45px;display:block}.scene04-layout{grid-template-columns:1fr;gap:38px}.scene04-index{margin-top:45px}.scene04 h2{font-size:clamp(48px,12vw,76px)}.scene04-portrait{aspect-ratio:5/4;max-height:390px}.scene04-bottom{margin-top:45px;align-items:flex-start;flex-direction:column}.scene04-bottom p{margin:0}}
+.scene05,.scene06,.scene07{position:relative;isolation:isolate;overflow:hidden;background:#0a0906;color:var(--ivory);padding:clamp(85px,11vh,130px) clamp(24px,8vw,120px)}
+.scene05{min-height:100svh}.scene05-bg,.scene06-bg,.scene07-bg{position:absolute;inset:0;z-index:-2}
+.scene05-bg{background:linear-gradient(90deg,rgba(8,7,5,.96),rgba(8,7,5,.78) 55%,rgba(8,7,5,.4)),url('./scene01-hero.webp') 65% center/cover;filter:saturate(.55)}
+.scene05:after,.scene06:after,.scene07:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#090805,transparent 25%,transparent 75%,#090805);pointer-events:none}
+.scene-inner{max-width:1120px;margin:auto}
+.scene-kicker{font:9px Arial,sans-serif;letter-spacing:.3em;color:#c8ad70}
+.scene05 h2,.scene06 h2,.scene07 h2{font-size:clamp(48px,8vw,104px);line-height:.88;letter-spacing:-.065em;font-weight:400;margin:28px 0}
+.scene05 h2 em,.scene06 h2 em,.scene07 h2 em{font-style:italic;color:#c8ad70}
+.scene05-lead{font:italic clamp(18px,2vw,24px)/1.5 Georgia,serif;color:#e1d5bf;max-width:570px}
+.sensory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#b99d6244;margin-top:65px;border:1px solid #b99d6244}
+.sensory-card{background:#100e09;padding:27px 24px;min-height:180px}
+.sensory-card span{font:8px Arial,sans-serif;letter-spacing:.25em;color:#c8ad70}
+.sensory-card h3{font:400 24px Georgia,serif;margin:18px 0 10px}
+.sensory-card p{font:12px/1.7 Arial,sans-serif;color:#bfb5a2;margin:0}
+.scene-foot{margin-top:38px;font:9px/1.8 Arial,sans-serif;letter-spacing:.22em;color:#bba77b}
+.scene06{min-height:100svh;display:flex;align-items:center}
+.scene06-bg{background:linear-gradient(90deg,rgba(8,7,5,.97),rgba(8,7,5,.82) 58%,rgba(8,7,5,.55)),url('./scene01-hero.webp') 30% center/cover;filter:sepia(.45)}
+.supply-intro{max-width:690px}.supply-intro>p:not(.scene-kicker){font:13px/1.9 Arial,sans-serif;color:#c5baa5;max-width:560px}
+.supply-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px}
+.supply-step{border-top:1px solid #b99d62;padding-top:18px}
+.supply-step span{font:8px Arial,sans-serif;letter-spacing:.25em;color:#c8ad70}
+.supply-step h3{font:400 20px Georgia,serif;margin:13px 0}
+.supply-step p{font:11px/1.7 Arial,sans-serif;color:#bfb5a2;margin:0}
+.scene07{min-height:100svh;display:flex;align-items:center}
+.scene07-bg{background:radial-gradient(ellipse at 75% 45%,#302315 0%,#14100a 32%,#090805 72%)}
+.scene07-layout{max-width:1120px;width:100%;margin:auto;display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}
+.scene07-copy>p:not(.scene-kicker){font:13px/1.9 Arial,sans-serif;color:#c5baa5;max-width:470px}
+.sample-form{border:1px solid #b99d6266;background:#100e09cc;padding:clamp(22px,4vw,38px)}
+.sample-form label{display:block;font:8px Arial,sans-serif;letter-spacing:.2em;color:#c8ad70;margin:0 0 9px}
+.sample-form input,.sample-form textarea,.sample-form select{width:100%;border:1px solid #ffffff30;background:#090805;color:#eee5d3;padding:13px 12px;margin-bottom:18px;border-radius:0;font:12px Arial,sans-serif}
+.sample-form textarea{min-height:85px;resize:vertical}
+.sample-form button{width:100%;border:1px solid #b99d62;background:#b99d62;color:#100d07;padding:16px 12px;font:9px Arial,sans-serif;letter-spacing:.2em;cursor:pointer}
+.form-note{font:10px/1.6 Arial,sans-serif;color:#bfb5a2;margin:14px 0 0}
+.scene-nav{display:flex;justify-content:space-between;gap:18px;max-width:1120px;margin:48px auto 0;border-top:1px solid #ffffff28;padding-top:20px}
+.scene-nav button{border:1px solid #b99d62;background:transparent;color:#e9d8b4;padding:13px 16px;font:8px Arial,sans-serif;letter-spacing:.18em;cursor:pointer}
+@media(max-width:700px){.scene05,.scene06,.scene07{padding:90px 25px 48px}.scene05 h2,.scene06 h2,.scene07 h2{font-size:clamp(48px,13vw,78px)}.sensory-grid{grid-template-columns:1fr;margin-top:42px}.sensory-card{min-height:unset;padding:22px}.scene06{display:block}.supply-steps{grid-template-columns:1fr 1fr;gap:28px 18px;margin-top:42px}.scene07-layout{grid-template-columns:1fr;gap:36px}.scene-nav{margin-top:40px;flex-wrap:wrap}.scene-nav button{flex:1}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -172,6 +208,59 @@ h1 em{color:#d6bd82;font-style:italic}
  </div>
  <div class="scene04-bottom"><p>THE MACHINE PROVIDES THE TOOLS.<br>THE HUMAN MAKES THE DECISIONS.</p><button id="backToRoast">← RETURN TO THE ROAST</button></div>
 </section>
+<section class="scene05" id="scene05">
+ <div class="scene05-bg" aria-hidden="true"></div>
+ <div class="scene-inner">
+  <p class="scene-kicker">THE SUPPLY ROOM / 05</p>
+  <h2>THE<br><em>SENSORY</em><br>ROOM.</h2>
+  <p class="scene05-lead">A coffee is not understood by looking at it alone. It is discovered through aroma, flavour, texture, and the memory it leaves behind.</p>
+  <div class="sensory-grid">
+   <article class="sensory-card"><span>01 / AROMA</span><h3>What rises first?</h3><p>The first impression begins before the first sip. Fragrance invites us to pay attention.</p></article>
+   <article class="sensory-card"><span>02 / FLAVOUR</span><h3>What unfolds?</h3><p>Acidity, sweetness, bitterness, and flavour notes build the coffee's expression.</p></article>
+   <article class="sensory-card"><span>03 / BODY</span><h3>What remains?</h3><p>Texture, balance, and aftertaste shape the experience from first contact to finish.</p></article>
+  </div>
+  <p class="scene-foot">TASTE IS PERSONAL. EVALUATION MAKES THE CONVERSATION CLEARER.</p>
+  <div class="scene-nav"><button id="backToHuman">← THE HUMAN ELEMENT</button><button id="toSupply">CONTINUE TO THE SUPPLY SYSTEM →</button></div>
+ </div>
+</section>
+<section class="scene06" id="scene06">
+ <div class="scene06-bg" aria-hidden="true"></div>
+ <div class="scene-inner">
+  <div class="supply-intro">
+   <p class="scene-kicker">THE SUPPLY ROOM / 06</p>
+   <h2>BUILT FOR<br><em>YOUR</em> BUSINESS.</h2>
+   <p>Great coffee needs to work beyond the tasting table. For a café, restaurant, or hospitality business, the right coffee conversation starts with understanding the people you serve and the experience you want to create.</p>
+  </div>
+  <div class="supply-steps">
+   <article class="supply-step"><span>01 / DISCOVER</span><h3>Understand the cup.</h3><p>Talk through your menu, brewing approach, and the flavour direction you are looking for.</p></article>
+   <article class="supply-step"><span>02 / EXPLORE</span><h3>Compare possibilities.</h3><p>Explore coffee options and discuss which direction makes sense for your concept.</p></article>
+   <article class="supply-step"><span>03 / EVALUATE</span><h3>Taste in context.</h3><p>Assess samples against your recipe, workflow, and customer experience.</p></article>
+   <article class="supply-step"><span>04 / ALIGN</span><h3>Build the fit.</h3><p>Discuss supply requirements and the next steps for a potential partnership.</p></article>
+  </div>
+  <div class="scene-nav"><button id="backToSensory">← THE SENSORY ROOM</button><button id="toSample">REQUEST A SAMPLE →</button></div>
+ </div>
+</section>
+<section class="scene07" id="scene07">
+ <div class="scene07-bg" aria-hidden="true"></div>
+ <div class="scene07-layout">
+  <div class="scene07-copy">
+   <p class="scene-kicker">THE SUPPLY ROOM / 07 — THE NEXT STEP</p>
+   <h2>LET THE<br><em>CUP</em><br>DECIDE.</h2>
+   <p>The best way to begin a coffee conversation is to taste, compare, and ask the right questions. Tell us a little about your business and what you are looking for.</p>
+   <p class="scene-foot">SAPTA WIJI — COFFEE ROASTERY<br>BEYOND THE BEANS.</p>
+  </div>
+  <form class="sample-form" id="sampleForm">
+   <label for="businessName">YOUR NAME</label><input id="businessName" name="name" autocomplete="name" required placeholder="Name">
+   <label for="businessType">BUSINESS / BRAND</label><input id="businessType" name="business" required placeholder="Coffee shop, restaurant, hotel...">
+   <label for="contactDetail">EMAIL OR WHATSAPP</label><input id="contactDetail" name="contact" required placeholder="How can Sapta Wiji reach you?">
+   <label for="coffeeNeed">WHAT ARE YOU LOOKING FOR?</label><select id="coffeeNeed" name="need"><option>Espresso blend</option><option>Filter coffee</option><option>House coffee / custom profile</option><option>Still exploring</option></select>
+   <label for="message">A LITTLE ABOUT YOUR NEED</label><textarea id="message" name="message" placeholder="Menu, brewing method, flavour direction, or questions..."></textarea>
+   <button type="submit">PREPARE MY SAMPLE REQUEST ↗</button>
+   <p class="form-note" id="formNote">This prepares a request message for you to copy and send to Sapta Wiji. It does not submit data to a server.</p>
+  </form>
+ </div>
+ <div class="scene-nav"><button id="backToSupply">← THE SUPPLY SYSTEM</button><button id="backToTop">BACK TO THE BEGINNING ↑</button></div>
+</section>
 <script>
 const hero=document.getElementById('hero'),touch=document.getElementById('touch');
 let opened=false;
@@ -181,6 +270,22 @@ document.getElementById('continue').addEventListener('click',()=>{document.getEl
 document.getElementById('backToEntry').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
 document.getElementById('backToOrigin').addEventListener('click',()=>{document.getElementById('scene02').scrollIntoView({behavior:'smooth'});});
 document.getElementById('backToRoast').addEventListener('click',()=>{document.getElementById('scene03').scrollIntoView({behavior:'smooth'});});
+const go=(id)=>document.getElementById(id).scrollIntoView({behavior:'smooth'});
+document.getElementById('backToHuman').addEventListener('click',()=>go('scene04'));
+document.getElementById('toSupply').addEventListener('click',()=>go('scene06'));
+document.getElementById('backToSensory').addEventListener('click',()=>go('scene05'));
+document.getElementById('toSample').addEventListener('click',()=>go('scene07'));
+document.getElementById('backToSupply').addEventListener('click',()=>go('scene06'));
+document.getElementById('backToTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('sampleForm').addEventListener('submit',async(e)=>{
+ e.preventDefault();
+ const d=new FormData(e.currentTarget);
+ const msg=['SAPTA WIJI — SAMPLE REQUEST','Name: '+d.get('name'),'Business: '+d.get('business'),'Contact: '+d.get('contact'),'Coffee interest: '+d.get('need'),'Notes: '+(d.get('message')||'-')].join('\n');
+ const note=document.getElementById('formNote');
+ try{await navigator.clipboard.writeText(msg);note.textContent='Request message copied. Paste it into your message to Sapta Wiji to send.';}
+ catch(err){note.textContent=msg;}
+});
+
 if(matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',e=>{if(opened)return;const x=(e.clientX/innerWidth-.5)*8,y=(e.clientY/innerHeight-.5)*8;document.querySelector('.art').style.transform=`scale(1.04) translate(${x}px,${y}px)`})}
 </script>
 </body></html>
